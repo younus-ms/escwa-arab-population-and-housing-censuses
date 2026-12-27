@@ -1,0 +1,950 @@
+{
+  "n": 23,
+  "rows": [
+    [
+      {
+        "l": [],
+        "t": "Country"
+      },
+      {
+        "l": [],
+        "t": "Year"
+      },
+      {
+        "l": [],
+        "t": "Producer"
+      },
+      {
+        "l": [],
+        "t": "Questionnaires"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Algeria"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.ons.dz/collections/",
+            "txt": "2008"
+          }
+        ],
+        "t": "1998 2008 2022"
+      },
+      {
+        "l": [
+          {
+            "href": "http://www.ons.dz/",
+            "txt": "National Office of Statistics"
+          }
+        ],
+        "t": "National Office of Statistics"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/household_form_1998.pdf",
+            "txt": "Questionnaire1998 (FR / AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/household_form_2008.pdf",
+            "txt": "Questionnaire2008-1 (FR / AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/nomadic_form_2008.pdf",
+            "txt": "Questionnaire2008-2 (FR / AR)"
+          }
+        ],
+        "t": "Questionnaire1998 (FR / AR) Questionnaire2008-1 (FR / AR) Questionnaire2008-2 (FR / AR)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Bahrain"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.data.gov.bh/explore/?disjunctive.theme&sort=modified",
+            "txt": "2020"
+          }
+        ],
+        "t": "2001 2010 2020"
+      },
+      {
+        "l": [
+          {
+            "href": "http://www.iga.gov.bh/en/",
+            "txt": "Information & eGovernment Authority"
+          }
+        ],
+        "t": "Information & eGovernment Authority"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/bahrain_2001-census_questinnaire_ar.pdf",
+            "txt": "Questionnaire2001 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/bahrain_2010-census_questinnaire.pdf",
+            "txt": "Questionnaire2010 (EN / AR)"
+          }
+        ],
+        "t": "Questionnaire2001 (AR) Questionnaire2010 (EN / AR)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Comoros"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.inseed-comores.org/category/enquetes/rgph-2017/",
+            "txt": "2017"
+          }
+        ],
+        "t": "1991 2003 2017"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.inseed-comores.org/",
+            "txt": "National Institute of Statistics and Economic and Demographic Studies"
+          }
+        ],
+        "t": "National Institute of Statistics and Economic and Demographic Studies"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/Questionnaire-Menage-Ordinaire_Comoros.pdf",
+            "txt": "Questionnaire2017(Fr)"
+          }
+        ],
+        "t": "Questionnaire2017(Fr)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Djibouti"
+      },
+      {
+        "l": [
+          {
+            "href": "https://djibouti.opendataforafrica.org/kvxtewg/census-data",
+            "txt": "2009"
+          },
+          {
+            "href": "https://instad.dj/rgph",
+            "txt": "2024"
+          }
+        ],
+        "t": "2009 2024"
+      },
+      {
+        "l": [
+          {
+            "href": "https://instad.dj/",
+            "txt": "Institute of Statistics (INSTAD)"
+          }
+        ],
+        "t": "Institute of Statistics (INSTAD)"
+      },
+      {
+        "l": [
+          {
+            "href": "http://www.ministere-finances.dj/?p=statistiques",
+            "txt": "Questionnaire2009(Fr)"
+          }
+        ],
+        "t": "Questionnaire2009(Fr)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Egypt"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.capmas.gov.eg/party/party.html",
+            "txt": "2017"
+          }
+        ],
+        "t": "1996 2006 2017"
+      },
+      {
+        "l": [
+          {
+            "href": "https://capmas.gov.eg/HomePage.aspx",
+            "txt": "Central Agency for Public mobilization and Statistics"
+          }
+        ],
+        "t": "Central Agency for Public mobilization and Statistics"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/egypt-foreigners_form_1996-en.pdf",
+            "txt": "Questionnaire1996 (EN)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/egypt-general_form_1996-ar.pdf",
+            "txt": "Questionnaire 1996 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/egypt-bldg_reg_2006.pdf",
+            "txt": "Questionnaire2006-1 (EN)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/egypt-foreigners_form_2006.pdf",
+            "txt": "Questionnaire2006-2 (EN)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/egypt-household_form_2006.pdf",
+            "txt": "Questionnaire2006-3 (EN)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/egypt-household_form_2006_ar.pdf",
+            "txt": "Questionnaire 2006 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/egypt_2017_questionnaire.pdf",
+            "txt": "Questionnaire 2017 (AR)"
+          }
+        ],
+        "t": "Questionnaire1996 (EN) Questionnaire 1996 (AR) Questionnaire2006-1 (EN) Questionnaire2006-2 (EN) Questionnaire2006-3 (EN) Questionnaire 2006 (AR) Questionnaire 2017 (AR)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Iraq"
+      },
+      {
+        "l": [
+          {
+            "href": "http://cosit.gov.iq/AAS/section_2.php",
+            "txt": "1997"
+          },
+          {
+            "href": "https://cosit.gov.iq/images/census2024/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%20%D9%84%D9%84%D9%86%D8%B4%D8%B1.pdf",
+            "txt": "2024"
+          }
+        ],
+        "t": "1997 2024"
+      },
+      {
+        "l": [
+          {
+            "href": "https://cosit.gov.iq/ar/",
+            "txt": "Central Statistical Organization"
+          }
+        ],
+        "t": "Central Statistical Organization"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/iraq-hhld_form_1997.pdf",
+            "txt": "Questionnaire1997"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/iraq-hhld_form_1997_ar.pdf",
+            "txt": "Questionnaire1997 (AR)"
+          },
+          {
+            "href": "https://cosit.gov.iq/images/census2024/Enumeration%20Questionnaire%20English%20copy.pdf",
+            "txt": "Questionnaire2024"
+          }
+        ],
+        "t": "Questionnaire1997 Questionnaire1997 (AR) Questionnaire2024"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Jordan"
+      },
+      {
+        "l": [
+          {
+            "href": "http://dosweb.dos.gov.jo/censuses/population_housing/census2015/",
+            "txt": "2015"
+          }
+        ],
+        "t": "2004 2015"
+      },
+      {
+        "l": [
+          {
+            "href": "http://dosweb.dos.gov.jo/",
+            "txt": "Department of Statistics"
+          }
+        ],
+        "t": "Department of Statistics"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/jordan-buildings_and_housing_register_2004_0.pdf",
+            "txt": "Questionnaire2004-1 (EN / AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/jordan-collective_household_register_2004.pdf",
+            "txt": "Questionnaire2004-2 (EN / AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/jordan-hotel_lodging_register-2004_0.pdf",
+            "txt": "Questionnaire2004-3 (EN / AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/jordan-post_enumerations_register_2004.pdf",
+            "txt": "Questionnaire2004-4 (EN / AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/jordan-private_household_register_2004.pdf",
+            "txt": "Questionnaire2004-5 (EN / AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/JOR2015arHh.pdf",
+            "txt": "Questionnaire2015 (EN)"
+          }
+        ],
+        "t": "Questionnaire2004-1 (EN / AR) Questionnaire2004-2 (EN / AR) Questionnaire2004-3 (EN / AR) Questionnaire2004-4 (EN / AR) Questionnaire2004-5 (EN / AR) Questionnaire2015 (EN)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Kuwait"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.csb.gov.kw/Pages/Statistics?ID=6&ParentCatID=1",
+            "txt": "2011"
+          },
+          {
+            "href": "https://census.csb.gov.kw/index_EN",
+            "txt": "2021"
+          }
+        ],
+        "t": "1995 2011 2021"
+      },
+      {
+        "l": [
+          {
+            "href": "http://www.csb.gov.kw/Default_EN.aspx",
+            "txt": "Central Statistical Bureau"
+          }
+        ],
+        "t": "Central Statistical Bureau"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/kuwait-hhld_form_1995_en_-translation_of_ar.pdf",
+            "txt": "Questionnaire1995"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/kuwait-hhld_form_1995_ar.pdf",
+            "txt": "Questionnaire1995 (AR)"
+          }
+        ],
+        "t": "Questionnaire1995 Questionnaire1995 (AR)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Lebanon"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.academia.edu/25838460/The_Lebanese_census_of_1932_revisited._Who_are_the_Lebanese",
+            "txt": "1932"
+          }
+        ],
+        "t": "1932"
+      },
+      {
+        "l": [
+          {
+            "href": "http://cas.gov.lb/",
+            "txt": "Central Administration of Statistics"
+          }
+        ],
+        "t": "Central Administration of Statistics"
+      },
+      {
+        "l": [],
+        "t": ""
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Libya"
+      },
+      {
+        "l": [
+          {
+            "href": "http://bsc.ly/?P=5&sec_Id=18&dep_Id=6",
+            "txt": "2006"
+          }
+        ],
+        "t": "2006"
+      },
+      {
+        "l": [
+          {
+            "href": "http://bsc.ly/",
+            "txt": "Bureau of Statistics and Census"
+          }
+        ],
+        "t": "Bureau of Statistics and Census"
+      },
+      {
+        "l": [],
+        "t": ""
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Mauritania"
+      },
+      {
+        "l": [
+          {
+            "href": "https://ons.mr/index.php/publications/operations-statistiques/16-rgph-2013",
+            "txt": "2013"
+          },
+          {
+            "href": "https://ansade.mr/fr/communique-sur-les-resultats-definitifs-du-cinquieme-recensement-general-de-la-population-et-de-lhabitat-rgph5-de-2023/",
+            "txt": "2023"
+          }
+        ],
+        "t": "1988 2000 2013 2023"
+      },
+      {
+        "l": [
+          {
+            "href": "https://ons.mr/",
+            "txt": "National Statistical Office"
+          }
+        ],
+        "t": "National Statistical Office"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/MRT2000fr.pdf",
+            "txt": "Questionnaire2000 (FR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/MRT2013frarHh.pdf",
+            "txt": "Questionnaire2013 (FR)"
+          }
+        ],
+        "t": "Questionnaire2000 (FR) Questionnaire2013 (FR)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Morocco"
+      },
+      {
+        "l": [
+          {
+            "href": "https://rgph2014.hcp.ma/",
+            "txt": "2014"
+          },
+          {
+            "href": "https://www.recensement.ma/",
+            "txt": "2024"
+          }
+        ],
+        "t": "2004 2014 2024"
+      },
+      {
+        "l": [
+          {
+            "href": "http://www.hcp.ma/",
+            "txt": "Haut-Commissariat au plan"
+          }
+        ],
+        "t": "Haut-Commissariat au plan"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/morocco-hhld_form_2004_en.pdf",
+            "txt": "Questionnaire2004-1"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/morocco-hhld_form_2004_fr.pdf",
+            "txt": "Questionnaire2004-2 (FR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/morocco-_hhld_form_2004_ar.pdf",
+            "txt": "Questionnaire2004-1 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/morocco-nomadic_hhld_form_2004_ar.pdf",
+            "txt": "Questionnaire2004-2 (AR)"
+          },
+          {
+            "href": "https://rgph2014.hcp.ma/Questionnaire-du-RGPH-2014_a89.html",
+            "txt": "Questionnaire du RGPH 2014"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/Recensement%202024_Maroc.pdf",
+            "txt": "Questionnaire2024"
+          }
+        ],
+        "t": "Questionnaire2004-1 Questionnaire2004-2 (FR) Questionnaire2004-1 (AR) Questionnaire2004-2 (AR) Questionnaire du RGPH 2014 Questionnaire2024"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Oman"
+      },
+      {
+        "l": [
+          {
+            "href": "https://portal.ecensus.gov.om/ecen-portal/",
+            "txt": "2020"
+          }
+        ],
+        "t": "1993 2003 2010 2020"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.ncsi.gov.om/Pages/NCSI.aspx",
+            "txt": "National Center for Statistics and Information"
+          }
+        ],
+        "t": "National Center for Statistics and Information"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/oman_hhld_form_2003_0.pdf",
+            "txt": "Questionnaire2003"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/oman_bldg_list_2003_ar_0.pdf",
+            "txt": "Questionnaire2003-1 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/oman_hhld_form_2003_ar.pdf",
+            "txt": "Questionnaire2003-2 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/stmr_ltdd_njlyzy.xls",
+            "txt": "Questionnaire2010"
+          }
+        ],
+        "t": "Questionnaire2003 Questionnaire2003-1 (AR) Questionnaire2003-2 (AR) Questionnaire2010"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Palestine"
+      },
+      {
+        "l": [
+          {
+            "href": "http://www.pcbs.gov.ps/site/lang__en/616/site/1096/Default.aspx",
+            "txt": "2017"
+          }
+        ],
+        "t": "1997 2007 2017"
+      },
+      {
+        "l": [
+          {
+            "href": "http://www.pcbs.gov.ps/default.aspx",
+            "txt": "Palestinian Central Bureau of Statistics"
+          }
+        ],
+        "t": "Palestinian Central Bureau of Statistics"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/palestine_hhld_form_1997.pdf",
+            "txt": "Questionnaire1997"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/palestine_hhld_form_1997_ar.pdf",
+            "txt": "Questionnaire1997 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/palestine_hhld_form_2007.pdf",
+            "txt": "Questionnaire2007"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/palestine_hhld_form_2007_ar.pdf",
+            "txt": "Questionnaire2007 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/building_housing_units_and_households_questionnaire_palestine_2017_en.pdf",
+            "txt": "Building, Housing Units and Households Questionnaire 2017"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/establishments_questionnaire_palestine_2017_en.pdf",
+            "txt": "Establishments Questionnaire 2017"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/household_and_housing_conditions_questionnaire_palestine_2017_en.pdf",
+            "txt": "Household and Housing Conditions Questionnaire 2017"
+          }
+        ],
+        "t": "Questionnaire1997 Questionnaire1997 (AR) Questionnaire2007 Questionnaire2007 (AR) Building, Housing Units and Households Questionnaire 2017 Establishments Questionnaire 2017 Household and Housing Conditions Questionnaire 2017"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Qatar"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.npc.qa/en/statistics/Statistical%20Releases/General/Census/Population_Housing_Census_Bu_A_%201986.pdf",
+            "txt": "1986"
+          },
+          {
+            "href": "https://www.npc.qa/en/statistics/Statistical%20Releases/General/Census/Population_Houing_Census_Bu_A_1997.pdf",
+            "txt": "1997"
+          },
+          {
+            "href": "https://www.npc.qa/en/statistics/Pages/census/2004/default.aspx",
+            "txt": "2004"
+          },
+          {
+            "href": "https://www.npc.qa/en/statistics/Pages/census/2010/default.aspx",
+            "txt": "2010"
+          },
+          {
+            "href": "https://www.npc.qa/en/statistics/Pages/census/2015/default.aspx",
+            "txt": "2015"
+          },
+          {
+            "href": "https://www.npc.qa/en/statistics/census2020/Pages/results/default.aspx",
+            "txt": "2020"
+          }
+        ],
+        "t": "1986 1997 2004 2008 2010 2015 2020"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.npc.qa/en/pages/default.aspx",
+            "txt": "National Planning council"
+          }
+        ],
+        "t": "National Planning council"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/qatar_census1986-questionnaire_ar.pdf",
+            "txt": "Questionnaire1986"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/qatar_hhld_form_2004.pdf",
+            "txt": "Questionnaire2004"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/qatar_hhld_form_2004_ar.pdf",
+            "txt": "Questionnaire2004 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/qatar_hhld_form_2010.pdf",
+            "txt": "Questionnaire2010"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/qatar_hhld_form_2010_ar.pdf",
+            "txt": "Questionnaire2010 (AR)"
+          }
+        ],
+        "t": "Questionnaire1986 Questionnaire2004 Questionnaire2004 (AR) Questionnaire2010 Questionnaire2010 (AR)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Saudi Arabia"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.stats.gov.sa/documents/20117/1993170/en-Census-1413_2.pdf/a3ab5fe3-6814-5910-c9de-729b5dde2f80?t=1735194118775",
+            "txt": "1992"
+          },
+          {
+            "href": "https://www.stats.gov.sa/documents/20117/1993170/en-Census-All-1425_2.pdf/c1c2bb03-afaf-27c9-60b8-22c430885eb2?t=1735194010202",
+            "txt": "2004"
+          },
+          {
+            "href": "https://www.stats.gov.sa/documents/20117/1993170/en-census2010-dtl-result_2_1.pdf/1911ee31-e181-6ab9-cea2-f676501566df?t=1735193841114",
+            "txt": "2010"
+          },
+          {
+            "href": "https://saudicensus.sa/en",
+            "txt": "2022"
+          }
+        ],
+        "t": "1974 1992 2004 2010 2022"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.stats.gov.sa/en",
+            "txt": "General Authority for Statistics"
+          }
+        ],
+        "t": "General Authority for Statistics"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/saudi_hhld_form_2010_ar.pdf",
+            "txt": "Questionnaire2010 (AR)"
+          },
+          {
+            "href": "https://saudicensus.sa/sites/default/files/Saudi-Census-2022-Questionnaire-en.pdf",
+            "txt": "Questionnaire2022(EN)"
+          }
+        ],
+        "t": "Questionnaire2010 (AR) Questionnaire2022(EN)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Somalia"
+      },
+      {
+        "l": [],
+        "t": "1987 2024"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.nbs.gov.so/",
+            "txt": "Somalia National Bureau of Statistics"
+          }
+        ],
+        "t": "Somalia National Bureau of Statistics"
+      },
+      {
+        "l": [],
+        "t": ""
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "The Sudan"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/5th_sudan_census26_april_2009%20%28003%29_0.pdf",
+            "txt": "2008"
+          }
+        ],
+        "t": "2008"
+      },
+      {
+        "l": [
+          {
+            "href": "http://cbs.gov.sd/index.php/en/",
+            "txt": "National Bureau of Statistics"
+          }
+        ],
+        "t": "National Bureau of Statistics"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/sudan_hhld_long_form_2008_ar.pdf",
+            "txt": "Questionnaire2008 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/sudan_hhld_long_form_2008.pdf",
+            "txt": "Questionnaire2008-1"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/sudan_hhld_short_form_2008.pdf",
+            "txt": "Questionnaire2008-2"
+          }
+        ],
+        "t": "Questionnaire2008 (AR) Questionnaire2008-1 Questionnaire2008-2"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Syrian Arab Republic"
+      },
+      {
+        "l": [
+          {
+            "href": "http://cbssyr.sy/index-EN.htm",
+            "txt": "2004"
+          }
+        ],
+        "t": "2004"
+      },
+      {
+        "l": [
+          {
+            "href": "http://cbssyr.sy/index-EN.htm",
+            "txt": "Central Bureau of Statistics"
+          }
+        ],
+        "t": "Central Bureau of Statistics"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/syria_hhld_form_2004_ar.pdf",
+            "txt": "Questionnaire2004 (AR)"
+          }
+        ],
+        "t": "Questionnaire2004 (AR)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Tunisia"
+      },
+      {
+        "l": [
+          {
+            "href": "http://ins.tn/enquetes/recensement-general-de-la-population-et-de-lhabitat-2014",
+            "txt": "2014"
+          },
+          {
+            "href": "https://www.ins.tn/en/enquetes/population-and-housing-census-2024",
+            "txt": "2024"
+          }
+        ],
+        "t": "2004 2014 2024"
+      },
+      {
+        "l": [
+          {
+            "href": "https://ins.tn/",
+            "txt": "Institut National de la Statistique"
+          }
+        ],
+        "t": "Institut National de la Statistique"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/tunisia_hhld_form_2004_ar.pdf",
+            "txt": "Questionnaire2004 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/tunisia_hhld_form_2004_fr.pdf",
+            "txt": "Questionnaire2004 (FR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/TUN2014frHsHh.pdf",
+            "txt": "Questionnaire2014 (FR)"
+          }
+        ],
+        "t": "Questionnaire2004 (AR) Questionnaire2004 (FR) Questionnaire2014 (FR)"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "United Arab Emirates"
+      },
+      {
+        "l": [
+          {
+            "href": "https://fcsc.gov.ae/en-us/Pages/Statistics/Statistics-by-Subject.aspx#/%3Ffolder=Demography%20and%20Social/Census/Census%202005&subject=Demography%20and%20Social",
+            "txt": "2005"
+          }
+        ],
+        "t": "2005"
+      },
+      {
+        "l": [
+          {
+            "href": "https://fcsc.gov.ae/en-us",
+            "txt": "National Bureau of Statistics"
+          }
+        ],
+        "t": "National Bureau of Statistics"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/uae_hhld_form_2005.pdf",
+            "txt": "Questionnaire2005"
+          }
+        ],
+        "t": "Questionnaire2005"
+      }
+    ],
+    [
+      {
+        "l": [],
+        "t": "Yemen"
+      },
+      {
+        "l": [],
+        "t": "2004"
+      },
+      {
+        "l": [
+          {
+            "href": "https://cso-ye.org/en/",
+            "txt": "Central Statistical Organization"
+          }
+        ],
+        "t": "Central Statistical Organization"
+      },
+      {
+        "l": [
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/yemen_hhld_form_2004_ar.pdf",
+            "txt": "Questionnaire2004 (AR)"
+          },
+          {
+            "href": "https://www.unescwa.org/sites/default/files/inline-files/yemen_hhld_form_2004.pdf",
+            "txt": "Questionnaire2004"
+          }
+        ],
+        "t": "Questionnaire2004 (AR) Questionnaire2004"
+      }
+    ]
+  ],
+  "title": "Arab Population and Housing Censuses - United Nations Economic and Social Commission for Western Asia",
+  "url": "https://www.unescwa.org/tools/census"
+}
