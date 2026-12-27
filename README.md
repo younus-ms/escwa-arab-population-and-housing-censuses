@@ -1,5 +1,8 @@
 # تعدادات إسكوا — تعدادات السكان والمساكن العربية
 
+**أسئلة يجيبها:** أي البلدان نشرت تعدادها كاملًا؟ وأين تنقص بيانات المساكن؟
+**Questions it answers:** Which countries published a complete census, and where are the housing tables missing?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -122,3 +125,17 @@ python3 build/verify.py           # independent recomputation + DOM comparison -
 python3 build/selftest.py         # clicks every screen/control in both languages -> data/selftest.json
 python3 build/build_app.py        # -> app.html (single offline file)
 ```
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/build_analyses.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/build_analyses.py` to run after fetching the data from the source.
